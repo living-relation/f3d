@@ -26,3 +26,6 @@ _wasm_build
 # pkg-config examples build in-tree
 examples/libf3d/c/pkgconfig/check-engine-pkgconfig
 examples/libf3d/cpp/pkgconfig/check-engine-pkgconfig
+
+# Branch checklist (workstation-core template; never committed)
+TASK.md
